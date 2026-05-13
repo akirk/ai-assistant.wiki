@@ -5,6 +5,11 @@
 - [`ai_assistant_client_file_compact_bytes`](ai_assistant_client_file_compact_bytes)
 - [`ai_assistant_client_file_context_bytes`](ai_assistant_client_file_context_bytes)
 
+## class-conversations.php
+
+- [`ai_assistant_conversation_export_formats`](ai_assistant_conversation_export_formats) Filters conversation export formats.
+- [`ai_assistant_conversation_export_shrink_tool_calls`](ai_assistant_conversation_export_shrink_tool_calls) Filters messages before transcript-style exports render them.
+
 ## class-executor.php
 
 - [`ai_assistant_ability_instructions`](ai_assistant_ability_instructions) Filter the instructions injected into the AI context after an ability executes.

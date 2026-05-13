@@ -23,12 +23,12 @@ add_filter(
 
 ## Files
 
-- [includes/class-chat-ui.php:142](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L142)
+- [includes/class-chat-ui.php:144](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L144)
 ```php
 apply_filters('ai_assistant_ability_domains', [])
 ```
 
-- [includes/class-settings.php:2434](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L2434)
+- [includes/class-settings.php:2441](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L2441)
 ```php
 apply_filters('ai_assistant_ability_domains', [])
 ```
