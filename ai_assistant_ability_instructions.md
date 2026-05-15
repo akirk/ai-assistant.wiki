@@ -34,7 +34,7 @@ add_filter( 'ai_assistant_ability_instructions', function ( $instructions, $abil
 apply_filters('ai_assistant_ability_instructions', '', $ability_id, $arguments, $result)
 ```
 
-- [includes/class-settings.php:2980](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L2980)
+- [includes/class-settings.php:3006](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L3006)
 ```php
 apply_filters('ai_assistant_ability_instructions', '', $ability_id, (array) $sample_arguments, $result)
 ```
