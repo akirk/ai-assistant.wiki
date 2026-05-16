@@ -3,6 +3,9 @@
 
 - [`ai_assistant_client_file_compact_bytes`](ai_assistant_client_file_compact_bytes)
 - [`ai_assistant_client_file_context_bytes`](ai_assistant_client_file_context_bytes)
+- [`ai_assistant_tool_round_limit_coding`](ai_assistant_tool_round_limit_coding)
+- [`ai_assistant_tool_round_limit_consecutive_failures`](ai_assistant_tool_round_limit_consecutive_failures)
+- [`ai_assistant_tool_round_limit_default`](ai_assistant_tool_round_limit_default)
 
 ## class-conversations.php
 
