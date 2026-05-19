@@ -8,7 +8,7 @@
 - [`ai_assistant_tool_round_limit_default`](ai_assistant_tool_round_limit_default)
 - [`ai_assistant_welcome_tip_limit`](ai_assistant_welcome_tip_limit)
 - [`ai_assistant_welcome_tip_max_length`](ai_assistant_welcome_tip_max_length)
-- [`ai_assistant_welcome_tip_rules`](ai_assistant_welcome_tip_rules) Filter URL-scoped tip rules shown in the welcome area.
+- [`ai_assistant_welcome_tips`](ai_assistant_welcome_tips) Filter welcome tips keyed by first URL path component.
 
 ## class-conversations.php
 
