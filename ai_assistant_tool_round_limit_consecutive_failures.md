@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-chat-ui.php:198](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L198)
+- [includes/class-chat-ui.php:200](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L200)
 ```php
 apply_filters('ai_assistant_tool_round_limit_consecutive_failures', 3)
 ```
