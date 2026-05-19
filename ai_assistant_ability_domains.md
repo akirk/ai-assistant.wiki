@@ -24,7 +24,7 @@ add_filter( 'ai_assistant_ability_domains', function ( $domains ) {
 
 ## Files
 
-- [includes/class-settings.php:3027](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L3027)
+- [includes/class-settings.php:2976](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L2976)
 ```php
 apply_filters('ai_assistant_ability_domains', [])
 ```
