@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-chat-ui.php:196](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L196)
+- [includes/class-chat-ui.php:197](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L197)
 ```php
 apply_filters('ai_assistant_tool_round_limit_coding', 50)
 ```

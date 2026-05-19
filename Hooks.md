@@ -6,6 +6,9 @@
 - [`ai_assistant_tool_round_limit_coding`](ai_assistant_tool_round_limit_coding)
 - [`ai_assistant_tool_round_limit_consecutive_failures`](ai_assistant_tool_round_limit_consecutive_failures)
 - [`ai_assistant_tool_round_limit_default`](ai_assistant_tool_round_limit_default)
+- [`ai_assistant_welcome_tip_limit`](ai_assistant_welcome_tip_limit)
+- [`ai_assistant_welcome_tip_max_length`](ai_assistant_welcome_tip_max_length)
+- [`ai_assistant_welcome_tip_rules`](ai_assistant_welcome_tip_rules) Filter URL-scoped tip rules shown in the welcome area.
 
 ## class-conversations.php
 
