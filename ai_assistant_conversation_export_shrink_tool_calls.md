@@ -31,7 +31,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-conversations.php:160](https://github.com/akirk/ai-assistant/blob/main/includes/class-conversations.php#L160)
+- [includes/class-conversations.php:166](https://github.com/akirk/ai-assistant/blob/main/includes/class-conversations.php#L166)
 ```php
 apply_filters('ai_assistant_conversation_export_shrink_tool_calls', $messages, $conversation, $format)
 ```
