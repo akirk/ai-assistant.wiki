@@ -19,6 +19,10 @@
 
 - [`ai_assistant_ability_instructions`](ai_assistant_ability_instructions) Filter the instructions injected into the AI context after an ability executes.
 
+## class-llm-proxy.php
+
+- [`ai_assistant_llm_proxy_rate_limit_per_minute`](ai_assistant_llm_proxy_rate_limit_per_minute) Filters the per-user LLM proxy request limit per minute.
+
 ## class-settings.php
 
 - [`ai_assistant_ability_domains`](ai_assistant_ability_domains) Filter the ability domains injected into the AI system prompt.
