@@ -34,6 +34,7 @@
 - [`ai_assistant_tool_group_order`](ai_assistant_tool_group_order) Filters the display order for tool permission tabs.
 - [`ai_assistant_tool_meta`](ai_assistant_tool_meta) Filters tool metadata used by permissions UI and capability mapping.
 - [`ai_assistant_tool_order`](ai_assistant_tool_order) Filters the display order for tools within permission tabs.
+- [`wp_ai_provider_browser_status_scripts`](wp_ai_provider_browser_status_scripts)
 
 ## class-tools.php
 
