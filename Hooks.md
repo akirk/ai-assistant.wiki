@@ -31,6 +31,7 @@
 - [`ai_assistant_client_tool_definitions`](ai_assistant_client_tool_definitions)
 - [`ai_assistant_default_enabled_tools`](ai_assistant_default_enabled_tools) Filters the default enabled tools for new installations.
 - [`ai_assistant_file_endpoint_tools`](ai_assistant_file_endpoint_tools)
+- [`ai_assistant_system_prompt`](ai_assistant_system_prompt) Filters the complete system prompt before the skills summary is appended.
 - [`ai_assistant_tool_group_order`](ai_assistant_tool_group_order) Filters the display order for tool permission tabs.
 - [`ai_assistant_tool_meta`](ai_assistant_tool_meta) Filters tool metadata used by permissions UI and capability mapping.
 - [`ai_assistant_tool_order`](ai_assistant_tool_order) Filters the display order for tools within permission tabs.

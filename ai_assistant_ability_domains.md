@@ -3,7 +3,7 @@ Filter the ability domains injected into the AI system prompt.
 
 Returns an associative array mapping a plugin slug to a comma-separated list
 of topic keywords. The AI is instructed to always use the `ability` tool for
-these topics instead of generic tools like `run_php`, `find`, or `db_query`.
+these topics instead of generic tools like `find` or `db_query`.
 
 ## Example
 
