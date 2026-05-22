@@ -27,7 +27,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-llm-proxy.php:89](https://github.com/akirk/ai-assistant/blob/main/includes/class-llm-proxy.php#L89)
+- [includes/class-llm-proxy.php:177](https://github.com/akirk/ai-assistant/blob/main/includes/class-llm-proxy.php#L177)
 ```php
 apply_filters('ai_assistant_llm_proxy_rate_limit_per_minute', 60, $user_id)
 ```
