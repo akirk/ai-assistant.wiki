@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-settings.php:400](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L400)
+- [includes/class-settings.php:402](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L402)
 ```php
 apply_filters('ai_assistant_tool_order', $tool_order)
 ```

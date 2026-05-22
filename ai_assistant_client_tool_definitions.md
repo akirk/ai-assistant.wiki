@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-settings.php:301](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L301)
+- [includes/class-settings.php:303](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L303)
 ```php
 apply_filters('ai_assistant_client_tool_definitions', [])
 ```
