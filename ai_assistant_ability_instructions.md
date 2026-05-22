@@ -29,12 +29,12 @@ add_filter( 'ai_assistant_ability_instructions', function ( $instructions, $abil
 
 ## Files
 
-- [includes/class-executor.php:781](https://github.com/akirk/ai-assistant/blob/main/includes/class-executor.php#L781)
+- [includes/class-executor.php:699](https://github.com/akirk/ai-assistant/blob/main/includes/class-executor.php#L699)
 ```php
 apply_filters('ai_assistant_ability_instructions', '', $ability_id, $arguments, $result)
 ```
 
-- [includes/class-settings.php:3256](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L3256)
+- [includes/class-settings.php:3426](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L3426)
 ```php
 apply_filters('ai_assistant_ability_instructions', '', $ability_id, (array) $sample_arguments, $result)
 ```

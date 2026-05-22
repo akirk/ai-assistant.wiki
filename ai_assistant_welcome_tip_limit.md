@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-chat-ui.php:292](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L292)
+- [includes/class-chat-ui.php:295](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L295)
 ```php
 apply_filters('ai_assistant_welcome_tip_limit', 2, $context)
 ```
