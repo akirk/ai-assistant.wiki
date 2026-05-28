@@ -17,7 +17,6 @@
 
 ## class-executor.php
 
-- [`ai_assistant_ability_instructions`](ai_assistant_ability_instructions) Filter the instructions injected into the AI context after an ability executes.
 - [`ai_assistant_execute_tool`](ai_assistant_execute_tool) Lets extension modules execute tools outside the core switch.
 - [`ai_assistant_read_only_tool_names`](ai_assistant_read_only_tool_names) Filters tool names that are permitted for read-only users.
 
@@ -28,6 +27,7 @@
 ## class-settings.php
 
 - [`ai_assistant_ability_domains`](ai_assistant_ability_domains) Filter the ability domains injected into the AI system prompt.
+- [`ai_assistant_ability_instructions`](ai_assistant_ability_instructions) Filter the instructions injected into the AI context after an ability executes.
 - [`ai_assistant_client_tool_definitions`](ai_assistant_client_tool_definitions)
 - [`ai_assistant_default_enabled_tools`](ai_assistant_default_enabled_tools) Filters the default enabled tools for new installations.
 - [`ai_assistant_file_endpoint_tools`](ai_assistant_file_endpoint_tools)
