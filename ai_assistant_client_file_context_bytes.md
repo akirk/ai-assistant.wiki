@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-chat-ui.php:267](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L267)
+- [includes/class-chat-ui.php:285](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L285)
 ```php
 apply_filters('ai_assistant_client_file_context_bytes', 128 * 1024)
 ```

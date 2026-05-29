@@ -29,7 +29,7 @@ add_filter( 'ai_assistant_ability_domains', function ( $domains ) {
 apply_filters('ai_assistant_ability_domains', [])
 ```
 
-- [includes/class-chat-ui.php:276](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L276)
+- [includes/class-chat-ui.php:294](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L294)
 ```php
 apply_filters('ai_assistant_ability_domains', [])
 ```
