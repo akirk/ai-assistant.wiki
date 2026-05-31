@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-chat-ui.php:414](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L414)
+- [includes/class-chat-ui.php:424](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L424)
 ```php
 apply_filters('ai_assistant_context_compaction_summary_words', 700)
 ```

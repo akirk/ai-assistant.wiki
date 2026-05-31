@@ -9,6 +9,7 @@
 - [`ai_assistant_context_compaction_trigger_tokens`](ai_assistant_context_compaction_trigger_tokens) Filters the maximum number of consecutive failed tool rounds before
 - [`ai_assistant_provider_request_max_chars`](ai_assistant_provider_request_max_chars) Filters the approximate serialized request budget used before an LLM
 - [`ai_assistant_prune_stale_tool_results`](ai_assistant_prune_stale_tool_results) Filters whether resolved older compacted or oversized tool results
+- [`ai_assistant_stale_read_file_result_keep_limit`](ai_assistant_stale_read_file_result_keep_limit) Filters how many distinct recent read_file result windows are kept
 - [`ai_assistant_tool_result_array_max_items`](ai_assistant_tool_result_array_max_items) Filters the maximum number of array items retained when compacting
 - [`ai_assistant_tool_result_cache_limit`](ai_assistant_tool_result_cache_limit) Filters how many raw tool results are kept in the active browser
 - [`ai_assistant_tool_result_max_chars`](ai_assistant_tool_result_max_chars) Filters the maximum serialized size for one tool result sent to an

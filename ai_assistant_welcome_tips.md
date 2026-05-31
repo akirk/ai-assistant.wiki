@@ -32,7 +32,7 @@ add_filter( 'ai_assistant_welcome_tips', function ( $tips ) {
 
 ## Files
 
-- [includes/class-chat-ui.php:505](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L505)
+- [includes/class-chat-ui.php:515](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L515)
 ```php
 apply_filters('ai_assistant_welcome_tips', [], $context)
 ```

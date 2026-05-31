@@ -20,7 +20,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-chat-ui.php:411](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L411)
+- [includes/class-chat-ui.php:421](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L421)
 ```php
 apply_filters('ai_assistant_context_compaction_enabled', true)
 ```

@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-chat-ui.php:382](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L382)
+- [includes/class-chat-ui.php:392](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L392)
 ```php
 apply_filters('ai_assistant_tool_result_cache_limit', 20)
 ```
