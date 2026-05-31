@@ -33,7 +33,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-settings.php:3594](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L3594)
+- [includes/class-settings.php:3609](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L3609)
 ```php
 apply_filters('ai_assistant_ability_instructions', '', $ability_id, (array) $sample_arguments, $result)
 ```
