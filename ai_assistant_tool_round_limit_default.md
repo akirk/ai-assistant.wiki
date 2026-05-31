@@ -1,22 +1,26 @@
+
+Filters the default maximum number of consecutive tool-call rounds
+before the assistant stops the loop.
+
 ## Auto-generated Example
 
 ```php
 add_filter(
    'ai_assistant_tool_round_limit_default',
-    function( int $int ) {
+    function( int $rounds ) {
         // Your code here.
-        return $int;
+        return $rounds;
     }
 );
 ```
 
 ## Parameters
 
-- *`int`* `$int`
+- *`int`* `$rounds` Maximum default tool-call rounds. Default 25.
 
 ## Files
 
-- [includes/class-chat-ui.php:289](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L289)
+- [includes/class-chat-ui.php:370](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L370)
 ```php
 apply_filters('ai_assistant_tool_round_limit_default', 25)
 ```

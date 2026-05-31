@@ -1,11 +1,17 @@
 
 ## class-chat-ui.php
 
-- [`ai_assistant_client_file_compact_bytes`](ai_assistant_client_file_compact_bytes)
-- [`ai_assistant_client_file_context_bytes`](ai_assistant_client_file_context_bytes)
-- [`ai_assistant_tool_round_limit_coding`](ai_assistant_tool_round_limit_coding)
-- [`ai_assistant_tool_round_limit_consecutive_failures`](ai_assistant_tool_round_limit_consecutive_failures)
-- [`ai_assistant_tool_round_limit_default`](ai_assistant_tool_round_limit_default)
+- [`ai_assistant_client_file_compact_bytes`](ai_assistant_client_file_compact_bytes) Filters the target preview size for compacted browser-side text
+- [`ai_assistant_client_file_context_bytes`](ai_assistant_client_file_context_bytes) Filters the maximum text attachment size that may be inserted into
+- [`ai_assistant_provider_request_max_chars`](ai_assistant_provider_request_max_chars) Filters the approximate serialized request budget used before an LLM
+- [`ai_assistant_prune_stale_tool_results`](ai_assistant_prune_stale_tool_results) Filters whether resolved older compacted or oversized tool results
+- [`ai_assistant_tool_result_array_max_items`](ai_assistant_tool_result_array_max_items) Filters the maximum number of array items retained when compacting
+- [`ai_assistant_tool_result_cache_limit`](ai_assistant_tool_result_cache_limit) Filters how many raw tool results are kept in the active browser
+- [`ai_assistant_tool_result_max_chars`](ai_assistant_tool_result_max_chars) Filters the maximum serialized size for one tool result sent to an
+- [`ai_assistant_tool_result_string_max_chars`](ai_assistant_tool_result_string_max_chars) Filters the maximum string field size kept inside compacted tool
+- [`ai_assistant_tool_round_limit_coding`](ai_assistant_tool_round_limit_coding) Filters the maximum number of consecutive tool-call rounds for
+- [`ai_assistant_tool_round_limit_consecutive_failures`](ai_assistant_tool_round_limit_consecutive_failures) Filters the maximum number of consecutive failed tool rounds before
+- [`ai_assistant_tool_round_limit_default`](ai_assistant_tool_round_limit_default) Filters the default maximum number of consecutive tool-call rounds
 - [`ai_assistant_welcome_tip_limit`](ai_assistant_welcome_tip_limit)
 - [`ai_assistant_welcome_tip_max_length`](ai_assistant_welcome_tip_max_length)
 - [`ai_assistant_welcome_tips`](ai_assistant_welcome_tips) Filter welcome tips keyed by first URL path component.
@@ -26,7 +32,7 @@
 
 ## class-settings.php
 
-- [`ai_assistant_ability_domains`](ai_assistant_ability_domains) Filter the ability domains injected into the AI system prompt.
+- [`ai_assistant_ability_domains`](ai_assistant_ability_domains) Filters ability domain keywords exposed to the browser runtime.
 - [`ai_assistant_ability_instructions`](ai_assistant_ability_instructions) Filter the instructions injected into the AI context after an ability executes.
 - [`ai_assistant_client_tool_definitions`](ai_assistant_client_tool_definitions)
 - [`ai_assistant_default_enabled_tools`](ai_assistant_default_enabled_tools) Filters the default enabled tools for new installations.

@@ -1,22 +1,26 @@
+
+Filters the target preview size for compacted browser-side text
+attachments.
+
 ## Auto-generated Example
 
 ```php
 add_filter(
    'ai_assistant_client_file_compact_bytes',
-    function( 32*1024 ) {
+    function( int $bytes ) {
         // Your code here.
-        return 32*1024;
+        return $bytes;
     }
 );
 ```
 
 ## Parameters
 
-- `32*1024`
+- *`int`* `$bytes` Compact preview target size in bytes. Default 32768.
 
 ## Files
 
-- [includes/class-chat-ui.php:286](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L286)
+- [includes/class-chat-ui.php:301](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L301)
 ```php
 apply_filters('ai_assistant_client_file_compact_bytes', 32 * 1024)
 ```
