@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-settings.php:327](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L327)
+- [includes/class-settings.php:328](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L328)
 ```php
 apply_filters('ai_assistant_file_endpoint_tools', $tools)
 ```

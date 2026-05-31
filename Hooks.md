@@ -3,6 +3,10 @@
 
 - [`ai_assistant_client_file_compact_bytes`](ai_assistant_client_file_compact_bytes) Filters the target preview size for compacted browser-side text
 - [`ai_assistant_client_file_context_bytes`](ai_assistant_client_file_context_bytes) Filters the maximum text attachment size that may be inserted into
+- [`ai_assistant_context_compaction_enabled`](ai_assistant_context_compaction_enabled) Filters the maximum number of consecutive failed tool rounds before
+- [`ai_assistant_context_compaction_recent_messages`](ai_assistant_context_compaction_recent_messages)
+- [`ai_assistant_context_compaction_summary_words`](ai_assistant_context_compaction_summary_words)
+- [`ai_assistant_context_compaction_trigger_tokens`](ai_assistant_context_compaction_trigger_tokens) Filters the maximum number of consecutive failed tool rounds before
 - [`ai_assistant_provider_request_max_chars`](ai_assistant_provider_request_max_chars) Filters the approximate serialized request budget used before an LLM
 - [`ai_assistant_prune_stale_tool_results`](ai_assistant_prune_stale_tool_results) Filters whether resolved older compacted or oversized tool results
 - [`ai_assistant_tool_result_array_max_items`](ai_assistant_tool_result_array_max_items) Filters the maximum number of array items retained when compacting

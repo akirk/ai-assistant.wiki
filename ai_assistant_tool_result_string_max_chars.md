@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-chat-ui.php:321](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L321)
+- [includes/class-chat-ui.php:342](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L342)
 ```php
 apply_filters('ai_assistant_tool_result_string_max_chars', 8 * 1024)
 ```

@@ -19,7 +19,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-settings.php:297](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L297)
+- [includes/class-settings.php:298](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L298)
 ```php
 apply_filters('ai_assistant_tool_meta', $tools)
 ```
