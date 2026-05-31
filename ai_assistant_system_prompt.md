@@ -32,7 +32,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-settings.php:3466](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L3466)
+- [includes/class-settings.php:3520](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L3520)
 ```php
 apply_filters('ai_assistant_system_prompt', $prompt, $enabled_tools, $wp_info, $this)
 ```

@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-settings.php:266](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L266)
+- [includes/class-settings.php:273](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L273)
 ```php
 apply_filters('ai_assistant_default_enabled_tools', $tools)
 ```
