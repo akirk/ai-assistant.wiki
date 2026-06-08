@@ -1,4 +1,8 @@
 
+## class-assistant-themes.php
+
+- [`ai_assistant_themes`](ai_assistant_themes) Filters plugin-internal assistant presentation themes.
+
 ## class-chat-ui.php
 
 - [`ai_assistant_client_file_compact_bytes`](ai_assistant_client_file_compact_bytes) Filters the target preview size for compacted browser-side text
