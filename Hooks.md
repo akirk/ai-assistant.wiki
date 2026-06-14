@@ -23,7 +23,7 @@
 - [`ai_assistant_tool_round_limit_default`](ai_assistant_tool_round_limit_default) Filters the default maximum number of consecutive tool-call rounds
 - [`ai_assistant_welcome_tip_limit`](ai_assistant_welcome_tip_limit)
 - [`ai_assistant_welcome_tip_max_length`](ai_assistant_welcome_tip_max_length)
-- [`ai_assistant_welcome_tips`](ai_assistant_welcome_tips) Filter welcome tips keyed by first URL path component.
+- [`ai_assistant_welcome_tips`](ai_assistant_welcome_tips)
 
 ## class-conversations.php
 
