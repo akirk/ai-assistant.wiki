@@ -1,34 +1,34 @@
 
-Filters ability domain keywords exposed to the browser runtime.
+Filter the ability domains injected into the AI system prompt.
 
-These domains help the assistant route plugin-specific topics to the
-`ability` tool instead of generic file or database inspection.
+Returns an associative array mapping a plugin slug to a comma-separated list
+of topic keywords. The AI is instructed to always use the `ability` tool for
+these topics instead of generic tools like `find` or `db_query`.
 
-## Example
+## Auto-generated Example
 
 ```php
-add_filter( 'ai_assistant_ability_domains', function ( $domains ) {
-    $domains['my-plugin'] = 'invoices, billing, payments, clients';
-    return $domains;
-} );
+add_filter(
+   'ai_assistant_ability_domains',
+    function( array<string,string> $domains ) {
+        // Your code here.
+        return $domains;
+    }
+);
 ```
 
 ## Parameters
 
 - *`array<string,string>`* `$domains` Map of plugin slug => comma-separated topic keywords.
 
-## Returns
-
-`array<string,string>` The filtered domains map.
-
 ## Files
 
-- [includes/class-settings.php:3538](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L3538)
+- [includes/class-chat-ui.php:435](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L435)
 ```php
 apply_filters('ai_assistant_ability_domains', [])
 ```
 
-- [includes/class-chat-ui.php:435](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L435)
+- [includes/class-settings.php:3538](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L3538)
 ```php
 apply_filters('ai_assistant_ability_domains', [])
 ```
