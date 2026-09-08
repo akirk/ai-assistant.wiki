@@ -6,12 +6,17 @@
 ## class-chat-ui.php
 
 - [`ai_assistant_ability_domains`](ai_assistant_ability_domains) Filter the ability domains injected into the AI system prompt.
+- [`ai_assistant_ai_changes_url`](ai_assistant_ai_changes_url)
+- [`ai_assistant_chat_system_prompt`](ai_assistant_chat_system_prompt)
 - [`ai_assistant_client_file_compact_bytes`](ai_assistant_client_file_compact_bytes) Filters the target preview size for compacted browser-side text
 - [`ai_assistant_client_file_context_bytes`](ai_assistant_client_file_context_bytes) Filters the maximum text attachment size that may be inserted into
 - [`ai_assistant_context_compaction_enabled`](ai_assistant_context_compaction_enabled) Filters the maximum number of consecutive failed tool rounds before
 - [`ai_assistant_context_compaction_recent_messages`](ai_assistant_context_compaction_recent_messages)
 - [`ai_assistant_context_compaction_summary_words`](ai_assistant_context_compaction_summary_words)
 - [`ai_assistant_context_compaction_trigger_tokens`](ai_assistant_context_compaction_trigger_tokens) Filters the maximum number of consecutive failed tool rounds before
+- [`ai_assistant_current_page_context`](ai_assistant_current_page_context)
+- [`ai_assistant_file_tools_token`](ai_assistant_file_tools_token)
+- [`ai_assistant_file_tools_url`](ai_assistant_file_tools_url)
 - [`ai_assistant_provider_request_max_chars`](ai_assistant_provider_request_max_chars) Filters the approximate serialized request budget used before an LLM
 - [`ai_assistant_prune_stale_tool_results`](ai_assistant_prune_stale_tool_results) Filters whether resolved older compacted or oversized tool results
 - [`ai_assistant_stale_read_file_result_keep_limit`](ai_assistant_stale_read_file_result_keep_limit) Filters how many distinct recent read_file result windows are kept
@@ -34,9 +39,9 @@
 
 ## class-executor.php
 
-- [`ai_assistant_ability_instructions`](ai_assistant_ability_instructions) Filter the instructions injected into the AI context after an ability executes.
-- [`ai_assistant_execute_tool`](ai_assistant_execute_tool) Lets extension modules execute tools outside the core switch.
-- [`ai_assistant_read_only_tool_names`](ai_assistant_read_only_tool_names) Filters tool names that are permitted for read-only users.
+- [`ai_assistant_execute_file_tool`](ai_assistant_execute_file_tool)
+- [`ai_assistant_execute_tool`](ai_assistant_execute_tool)
+- [`ai_assistant_read_only_tool_names`](ai_assistant_read_only_tool_names)
 
 ## class-llm-proxy.php
 
@@ -44,9 +49,11 @@
 
 ## class-settings.php
 
+- [`ai_assistant_ability_instructions`](ai_assistant_ability_instructions)
 - [`ai_assistant_client_tool_definitions`](ai_assistant_client_tool_definitions)
 - [`ai_assistant_default_enabled_tools`](ai_assistant_default_enabled_tools) Filters the default enabled tools for new installations.
 - [`ai_assistant_file_endpoint_tools`](ai_assistant_file_endpoint_tools)
+- [`ai_assistant_settings_display_fields`](ai_assistant_settings_display_fields)
 - [`ai_assistant_system_prompt`](ai_assistant_system_prompt) Filters the complete system prompt before the skills summary is appended.
 - [`ai_assistant_tool_group_order`](ai_assistant_tool_group_order) Filters the display order for tool permission tabs.
 - [`ai_assistant_tool_meta`](ai_assistant_tool_meta) Filters tool metadata used by permissions UI and capability mapping.

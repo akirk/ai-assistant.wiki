@@ -28,7 +28,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-tools.php:34](https://github.com/akirk/ai-assistant/blob/main/includes/class-tools.php#L34)
+- [includes/class-tools.php:33](https://github.com/akirk/ai-assistant/blob/main/includes/class-tools.php#L33)
 ```php
 apply_filters('ai_assistant_tool_definitions', $tools, $this)
 ```

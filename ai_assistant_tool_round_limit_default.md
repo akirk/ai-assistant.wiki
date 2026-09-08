@@ -20,7 +20,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-chat-ui.php:401](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L401)
+- [includes/class-chat-ui.php:404](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L404)
 ```php
 apply_filters('ai_assistant_tool_round_limit_default', 25)
 ```

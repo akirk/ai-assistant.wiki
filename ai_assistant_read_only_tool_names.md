@@ -1,18 +1,15 @@
-
-Filters tool names that are permitted for read-only users.
-
 ## Auto-generated Example
 
 ```php
 add_filter(
    'ai_assistant_read_only_tool_names',
     function(
-        array<int,string> $read_only_tools,
-        string $tool_name,
-        array $arguments
+        $read_only,
+        $tool_name,
+        $arguments
     ) {
         // Your code here.
-        return $read_only_tools;
+        return $read_only;
     },
     10,
     3
@@ -21,15 +18,15 @@ add_filter(
 
 ## Parameters
 
-- *`array<int,string>`* `$read_only_tools` Read-only tool names.
-- *`string`* `$tool_name` Requested tool name.
-- *`array`* `$arguments` Requested tool arguments.
+- `$read_only`
+- `$tool_name`
+- `$arguments`
 
 ## Files
 
-- [includes/class-executor.php:50](https://github.com/akirk/ai-assistant/blob/main/includes/class-executor.php#L50)
+- [includes/class-executor.php:39](https://github.com/akirk/ai-assistant/blob/main/includes/class-executor.php#L39)
 ```php
-apply_filters('ai_assistant_read_only_tool_names', $read_only_tools, $tool_name, $arguments)
+apply_filters('ai_assistant_read_only_tool_names', $read_only, $tool_name, $arguments)
 ```
 
 
