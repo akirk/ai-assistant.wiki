@@ -26,7 +26,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-settings.php:3967](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L3967)
+- [includes/class-settings.php:4054](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L4054)
 ```php
 apply_filters('ai_assistant_ability_instructions', '', $ability_id, (array) $sample_arguments, $result)
 ```

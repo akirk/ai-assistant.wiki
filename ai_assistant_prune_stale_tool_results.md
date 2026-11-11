@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-chat-ui.php:374](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L374)
+- [includes/class-chat-ui.php:376](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L376)
 ```php
 apply_filters('ai_assistant_prune_stale_tool_results', true)
 ```
