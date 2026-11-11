@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-chat-ui.php:267](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L267)
+- [includes/class-chat-ui.php:274](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L274)
 ```php
 apply_filters('ai_assistant_file_tools_url', '')
 ```

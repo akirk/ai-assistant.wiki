@@ -22,7 +22,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-chat-ui.php:258](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L258)
+- [includes/class-chat-ui.php:265](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L265)
 ```php
 apply_filters(
             'ai_assistant_chat_system_prompt',
