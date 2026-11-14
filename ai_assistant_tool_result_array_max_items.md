@@ -20,7 +20,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-chat-ui.php:361](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L361)
+- [includes/class-chat-ui.php:373](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L373)
 ```php
 apply_filters('ai_assistant_tool_result_array_max_items', 40)
 ```

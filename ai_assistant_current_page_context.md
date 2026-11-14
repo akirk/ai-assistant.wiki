@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-chat-ui.php:264](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L264)
+- [includes/class-chat-ui.php:276](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L276)
 ```php
 apply_filters('ai_assistant_current_page_context', null)
 ```
