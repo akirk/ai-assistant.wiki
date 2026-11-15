@@ -11,7 +11,7 @@ add_action(
 
 ## Files
 
-- [includes/class-settings.php:2766](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L2766)
+- [includes/class-settings.php:2773](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L2773)
 ```php
 do_action('ai_assistant_settings_display_fields')
 ```
