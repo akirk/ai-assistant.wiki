@@ -5,7 +5,6 @@
 
 ## class-chat-ui.php
 
-- [`ai_assistant_ability_domains`](ai_assistant_ability_domains) Filter the ability domains injected into the AI system prompt.
 - [`ai_assistant_ai_changes_url`](ai_assistant_ai_changes_url)
 - [`ai_assistant_chat_system_prompt`](ai_assistant_chat_system_prompt)
 - [`ai_assistant_client_file_compact_bytes`](ai_assistant_client_file_compact_bytes) Filters the target preview size for compacted browser-side text
@@ -30,7 +29,6 @@
 - [`ai_assistant_welcome_tip_limit`](ai_assistant_welcome_tip_limit)
 - [`ai_assistant_welcome_tip_max_length`](ai_assistant_welcome_tip_max_length)
 - [`ai_assistant_welcome_tips`](ai_assistant_welcome_tips)
-- [`wp_ai_provider_browser_status_scripts`](wp_ai_provider_browser_status_scripts)
 
 ## class-conversations.php
 
@@ -49,6 +47,7 @@
 
 ## class-settings.php
 
+- [`ai_assistant_ability_domains`](ai_assistant_ability_domains) Filters ability domain keywords exposed to the browser runtime.
 - [`ai_assistant_ability_instructions`](ai_assistant_ability_instructions)
 - [`ai_assistant_client_tool_definitions`](ai_assistant_client_tool_definitions)
 - [`ai_assistant_default_enabled_tools`](ai_assistant_default_enabled_tools) Filters the default enabled tools for new installations.
@@ -58,6 +57,7 @@
 - [`ai_assistant_tool_group_order`](ai_assistant_tool_group_order) Filters the display order for tool permission tabs.
 - [`ai_assistant_tool_meta`](ai_assistant_tool_meta) Filters tool metadata used by permissions UI and capability mapping.
 - [`ai_assistant_tool_order`](ai_assistant_tool_order) Filters the display order for tools within permission tabs.
+- [`wp_ai_provider_browser_status_scripts`](wp_ai_provider_browser_status_scripts)
 
 ## class-tools.php
 
