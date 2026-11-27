@@ -24,7 +24,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-executor.php:39](https://github.com/akirk/ai-assistant/blob/main/includes/class-executor.php#L39)
+- [includes/class-executor.php:40](https://github.com/akirk/ai-assistant/blob/main/includes/class-executor.php#L40)
 ```php
 apply_filters('ai_assistant_read_only_tool_names', $read_only, $tool_name, $arguments)
 ```

@@ -30,7 +30,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-executor.php:53](https://github.com/akirk/ai-assistant/blob/main/includes/class-executor.php#L53)
+- [includes/class-executor.php:54](https://github.com/akirk/ai-assistant/blob/main/includes/class-executor.php#L54)
 ```php
 apply_filters(
             'ai_assistant_execute_tool',
