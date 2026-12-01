@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-assistant-themes.php:92](https://github.com/akirk/ai-assistant/blob/main/includes/class-assistant-themes.php#L92)
+- [includes/class-assistant-themes.php:103](https://github.com/akirk/ai-assistant/blob/main/includes/class-assistant-themes.php#L103)
 ```php
 apply_filters('ai_assistant_themes', $themes)
 ```
