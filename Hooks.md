@@ -63,3 +63,7 @@
 
 - [`ai_assistant_read_only_tool_definitions`](ai_assistant_read_only_tool_definitions) Filters read-only tool definitions.
 - [`ai_assistant_tool_definitions`](ai_assistant_tool_definitions) Filters tool definitions exposed by the PHP registry.
+
+## index.php
+
+- [`ai_assistant_conversations_user_switcher_enabled`](ai_assistant_conversations_user_switcher_enabled)

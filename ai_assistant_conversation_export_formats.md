@@ -25,7 +25,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-conversations.php:147](https://github.com/akirk/ai-assistant/blob/main/includes/class-conversations.php#L147)
+- [includes/class-conversations.php:183](https://github.com/akirk/ai-assistant/blob/main/includes/class-conversations.php#L183)
 ```php
 apply_filters('ai_assistant_conversation_export_formats', $formats, $conversation)
 ```

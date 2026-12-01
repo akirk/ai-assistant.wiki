@@ -16,7 +16,7 @@ add_action(
 do_action('wp_ai_provider_browser_status_scripts')
 ```
 
-- [includes/class-chat-ui.php:57](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L57)
+- [includes/class-chat-ui.php:63](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L63)
 ```php
 do_action('wp_ai_provider_browser_status_scripts')
 ```

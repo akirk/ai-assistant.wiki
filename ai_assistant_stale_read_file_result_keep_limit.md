@@ -23,7 +23,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-chat-ui.php:405](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L405)
+- [includes/class-chat-ui.php:412](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L412)
 ```php
 apply_filters('ai_assistant_stale_read_file_result_keep_limit', 8)
 ```
