@@ -11,7 +11,7 @@ add_action(
 
 ## Files
 
-- [includes/class-settings.php:44](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L44)
+- [includes/class-settings.php:45](https://github.com/akirk/ai-assistant/blob/main/includes/class-settings.php#L45)
 ```php
 do_action('wp_ai_provider_browser_status_scripts')
 ```

@@ -16,7 +16,7 @@ add_filter(
 
 ## Files
 
-- [includes/class-chat-ui.php:454](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L454)
+- [includes/class-chat-ui.php:457](https://github.com/akirk/ai-assistant/blob/main/includes/class-chat-ui.php#L457)
 ```php
 apply_filters('ai_assistant_context_compaction_recent_messages', 24)
 ```
